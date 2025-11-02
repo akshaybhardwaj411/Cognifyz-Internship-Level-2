@@ -1,0 +1,17 @@
+During my internship, I started realizing how different real-world coding is from what we usually practice in college. 
+In college, most problems have clear inputs, defined outputs, and a fixed way to solve them. 
+But when you start working on actual projects, you face messy data, unexpected errors, and unclear requirements. 
+That’s when you understand why debugging and patience are just as important as logic and syntax.
+
+Python turned out to be the perfect language for this phase of learning. 
+It’s simple to read but powerful enough to handle real tasks like automation, data cleaning, and web scraping. 
+I used to think coding was only for people who build big apps or games, but now I know it’s also about saving time, improving accuracy, and thinking efficiently. 
+Every small script that works correctly feels like a tiny victory.
+
+One more thing I learned is that good programmers don’t rush. 
+They plan, write small parts first, test often, and improve step by step. 
+At Cognifyz, while completing my Python tasks, I realized that writing clean code matters more than writing long code. 
+Comments, indentation, and structure help others — and even your future self — understand what’s happening in the program.
+
+In short, coding is not about typing fast; it’s about thinking clearly. 
+Every bug is a lesson, every correction is progress, and every working program builds confidence for the next challenge.
